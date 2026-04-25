@@ -1,0 +1,7 @@
+body{
+    background:
+    url(sawirka44.jpg),
+    linear-gradient(to right,blue, purple);
+    background-size: cover;
+    background-position: center;
+}
